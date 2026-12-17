@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlmashCoin (ALM)</title>
+<style>
+body {
+  background: #080b12;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 30px 15px;
+}
+h1 { color: #f3c65b; font-size: 45px; }
+.coin {
+  width: 150px;
+  height: 150px;
+  border: 6px double #f3c65b;
+  border-radius: 50%;
+  margin: 35px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f3c65b;
+  font-size: 75px;
+  font-weight: bold;
+}
+.box {
+  background: #151d2c;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 500px;
+  border-radius: 15px;
+}
+h2 { color: #f3c65b; }
+</style>
+</head>
+<body>
+
+<div class="coin">A</div>
+
+<h1>ALMASHCOIN</h1>
+<p>BUILD • LEARN • GROW</p>
+
+<div class="box">
+<h2>О проекте</h2>
+<p>AlmashCoin — учебный криптопроект, посвящённый изучению технологии блокчейн.</p>
+</div>
+
+<div class="box">
+<h2>Информация о токене</h2>
+<p>Название: AlmashCoin</p>
+<p>Тикер: ALM</p>
+<p>Количество: 100 000 000</p>
+<p>Статус: тестовая версия</p>
+</div>
+
+<div class="box">
+<h2>Наш план</h2>
+<p>1. Разработка проекта</p>
+<p>2. Проверка безопасности</p>
+<p>3. Развитие сообщества</p>
+</div>
+
+<p>© 2026 AlmashCoin</p>
+
+</body>
+</html>
